@@ -1,0 +1,120 @@
+h1 {
+	font-size: 32px;
+	color: blue;
+}
+
+h2 {
+	font-weight: bold;
+	text-align: center;
+}
+
+section {
+	background-color: lightblue;
+}
+
+article {
+	margin: 40px auto; 
+	text-align: justify
+}
+
+.red {
+	color: red;
+}
+
+.fsln {
+	font-size: 20px;
+line-height: 150%;
+}
+
+.tt {
+	text-transform: uppercase;
+}
+
+.ls {
+	letter-spacing: 2px;
+}
+
+.fs {
+	font-style: italic;
+}
+
+.bc {
+	background-color: yellow;
+}
+
+.pbc {
+	padding: 20px;
+	background-color: lightgray;
+}
+
+.mb {
+	margin: 30px;
+	border: 2px;
+}
+
+.ctd {
+	color: green;
+	text-decoration: none;
+}
+
+.bcc {
+	background-color: blue;
+	color: white;
+}
+
+.p {
+	padding: 10px;
+}
+
+.lst {
+	list-style-type: square;
+}
+
+.lfs {
+font-size: 10px;
+}
+
+.ml {
+	margin-left: 20px;
+}
+
+.fw {
+	font-weight: bold;
+}
+
+.lc {
+	color: purple;
+}
+
+img {
+	width: 150px;
+	border-radius: 50%;
+}
+
+.tbc {
+	background-color: gray;
+}
+
+.tp {
+	padding: 10px;
+}
+
+.bsb {
+	border: 1px solid black
+}
+
+.tta {
+	text-align: center;
+}
+
+form {
+	margin-top: 20px;
+	padding: 10px;
+}
+ input {
+border: 1px solid blue;
+ }
+footer {
+	font-size: 14px;
+	text-align: center;
+}
